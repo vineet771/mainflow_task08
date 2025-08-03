@@ -1,0 +1,11 @@
+Transaction ID,Amount,Type,Is Fraud
+1001,2500.50,credit,0
+1002,9800.00,debit,1
+1003,130.75,debit,0
+1004,11500.00,credit,1
+1005,450.00,debit,0
+1006,1200.00,credit,0
+1007,8700.30,debit,1
+1008,200.00,credit,0
+1009,600.50,debit,0
+1010,15000.00,credit,1
